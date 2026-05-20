@@ -1,0 +1,2 @@
+2026-05-20 00:51:19,884 | WARNING  | apex_fx_bot.telegram_bot.bot | /home/user/webapp/apex_fx_bot/telegram_bot/bot.py:41 | Telegram disabled: missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID
+2026-05-20 00:51:44,121 | WARNING  | apex_fx_bot.telegram_bot.bot | /home/user/webapp/apex_fx_bot/telegram_bot/bot.py:41 | Telegram disabled: missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID

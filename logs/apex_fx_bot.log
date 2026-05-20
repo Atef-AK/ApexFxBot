@@ -1,0 +1,71 @@
+2026-05-20 00:47:50 | INFO     | apex_fx_bot.utils.logging_config | Logging initialized | level=INFO | dir=/home/user/webapp/logs
+2026-05-20 00:47:51 | INFO     | apex_fx_bot.data_feed.providers.mock_provider | MockProvider connected (synthetic feed)
+2026-05-20 00:47:51 | INFO     | backtest                     | Fetching 3000 1m bars for EURUSD ...
+2026-05-20 00:47:51 | INFO     | backtest                     | Running backtest ...
+2026-05-20 00:47:59 | INFO     | apex_fx_bot.utils.logging_config | Logging initialized | level=INFO | dir=/home/user/webapp/logs
+2026-05-20 00:47:59 | INFO     | apex_fx_bot.data_feed.providers.mock_provider | MockProvider connected (synthetic feed)
+2026-05-20 00:47:59 | INFO     | backtest                     | Fetching 8000 1m bars for XAUUSD ...
+2026-05-20 00:47:59 | INFO     | backtest                     | Running backtest ...
+2026-05-20 00:48:13 | INFO     | apex_fx_bot.utils.logging_config | Logging initialized | level=INFO | dir=/home/user/webapp/logs
+2026-05-20 00:48:13 | INFO     | apex_fx_bot.data_feed.providers.mock_provider | MockProvider connected (synthetic feed)
+2026-05-20 00:48:27 | INFO     | apex_fx_bot.utils.logging_config | Logging initialized | level=INFO | dir=/home/user/webapp/logs
+2026-05-20 00:48:28 | INFO     | apex_fx_bot.data_feed.providers.mock_provider | MockProvider connected (synthetic feed)
+2026-05-20 00:48:28 | INFO     | backtest                     | Fetching 30000 1m bars for XAUUSD ...
+2026-05-20 00:48:28 | INFO     | backtest                     | Running backtest ...
+2026-05-20 00:50:34 | INFO     | apex_fx_bot.utils.logging_config | Logging initialized | level=INFO | dir=/home/user/webapp/logs
+2026-05-20 00:50:34 | INFO     | apex_fx_bot.data_feed.providers.mock_provider | MockProvider connected (synthetic feed)
+2026-05-20 00:50:34 | INFO     | backtest                     | Fetching 30000 1m bars for EURUSD ...
+2026-05-20 00:50:34 | INFO     | backtest                     | Running backtest ...
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.utils.logging_config | Logging initialized | level=INFO | dir=/home/user/webapp/logs
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.core.orchestrator | ════════════════════════════════════════
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.core.orchestrator |   Apex FX Bot starting (env=prod)
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.core.orchestrator |   Symbols=['EURUSD', 'GBPUSD', 'USDJPY', 'GBPJPY', 'EURJPY', 'XAUUSD', 'US30', 'NAS100'] | TFs=['4H', '1H', '15M', '5M'] | provider=mock
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.core.orchestrator | ════════════════════════════════════════
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.database.session | Initializing database schema (create_all)...
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.database.session | Database schema ready.
+2026-05-20 00:51:19 | WARNING  | apex_fx_bot.telegram_bot.bot | Telegram disabled: missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.data_feed.providers.mock_provider | MockProvider connected (synthetic feed)
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.data_feed.manager | History refresh complete: 32/32 OK
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.data_feed.manager | DataFeedManager started: 8 symbols x 4 TFs
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.news_engine.calendar | Calendar refreshed: 1 events from mock
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.signal_engine.engine | SignalEngine started (refresh=5s, min_conf=40)
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.signal_engine.trade_manager | TradeManager started
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.core.watchdog    | Watchdog started (interval=30s)
+2026-05-20 00:51:19 | INFO     | apscheduler.scheduler        | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-20 00:51:19 | INFO     | apscheduler.scheduler        | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-20 00:51:19 | INFO     | apscheduler.scheduler        | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-20 00:51:19 | INFO     | apscheduler.scheduler        | Added job "refresh_calendar" to job store "default"
+2026-05-20 00:51:19 | INFO     | apscheduler.scheduler        | Added job "Scheduler._send_recap" to job store "default"
+2026-05-20 00:51:19 | INFO     | apscheduler.scheduler        | Added job "Scheduler._daily_perf_rollup" to job store "default"
+2026-05-20 00:51:19 | INFO     | apscheduler.scheduler        | Scheduler started
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.core.scheduler   | Scheduler started with 3 jobs
+2026-05-20 00:51:19 | INFO     | apex_fx_bot.core.orchestrator | All services started.
+2026-05-20 00:51:33 | INFO     | apex_fx_bot.core.orchestrator | Shutting down...
+2026-05-20 00:51:33 | INFO     | apex_fx_bot.signal_engine.engine | SignalEngine stopped
+2026-05-20 00:51:33 | INFO     | apex_fx_bot.data_feed.manager | DataFeedManager stopped
+2026-05-20 00:51:33 | INFO     | apscheduler.scheduler        | Scheduler has been shut down
+2026-05-20 00:51:33 | INFO     | apex_fx_bot.core.orchestrator | Bye.
+2026-05-20 00:51:43 | INFO     | apex_fx_bot.utils.logging_config | Logging initialized | level=INFO | dir=/home/user/webapp/logs
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.core.orchestrator | ════════════════════════════════════════
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.core.orchestrator |   Apex FX Bot starting (env=prod)
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.core.orchestrator |   Symbols=['EURUSD', 'GBPUSD', 'USDJPY', 'GBPJPY', 'EURJPY', 'XAUUSD', 'US30', 'NAS100'] | TFs=['4H', '1H', '15M', '5M'] | provider=mock
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.core.orchestrator | ════════════════════════════════════════
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.database.session | Initializing database schema (create_all)...
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.database.session | Database schema ready.
+2026-05-20 00:51:44 | WARNING  | apex_fx_bot.telegram_bot.bot | Telegram disabled: missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.data_feed.providers.mock_provider | MockProvider connected (synthetic feed)
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.data_feed.manager | History refresh complete: 32/32 OK
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.data_feed.manager | DataFeedManager started: 8 symbols x 4 TFs
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.news_engine.calendar | Calendar refreshed: 1 events from mock
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.signal_engine.engine | SignalEngine started (refresh=5s, min_conf=40)
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.signal_engine.trade_manager | TradeManager started
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.core.watchdog    | Watchdog started (interval=30s)
+2026-05-20 00:51:44 | INFO     | apscheduler.scheduler        | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-20 00:51:44 | INFO     | apscheduler.scheduler        | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-20 00:51:44 | INFO     | apscheduler.scheduler        | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-20 00:51:44 | INFO     | apscheduler.scheduler        | Added job "refresh_calendar" to job store "default"
+2026-05-20 00:51:44 | INFO     | apscheduler.scheduler        | Added job "Scheduler._send_recap" to job store "default"
+2026-05-20 00:51:44 | INFO     | apscheduler.scheduler        | Added job "Scheduler._daily_perf_rollup" to job store "default"
+2026-05-20 00:51:44 | INFO     | apscheduler.scheduler        | Scheduler started
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.core.scheduler   | Scheduler started with 3 jobs
+2026-05-20 00:51:44 | INFO     | apex_fx_bot.core.orchestrator | All services started.

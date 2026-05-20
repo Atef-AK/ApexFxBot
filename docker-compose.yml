@@ -1,0 +1,58 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: apex-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-apexfx}
+      POSTGRES_USER: ${POSTGRES_USER:-apexfx}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-apexfx}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "${POSTGRES_USER:-apexfx}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks: [apex-net]
+
+  redis:
+    image: redis:7-alpine
+    container_name: apex-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks: [apex-net]
+
+  apex-bot:
+    build: .
+    container_name: apex-bot
+    restart: unless-stopped
+    env_file: .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - ./logs:/app/logs
+    ports:
+      - "8080:8080"   # FastAPI /health + admin
+    networks: [apex-net]
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  apex-net:
+    driver: bridge

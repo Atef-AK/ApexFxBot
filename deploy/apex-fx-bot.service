@@ -1,0 +1,27 @@
+[Unit]
+Description=Apex FX Bot - autonomous forex signal engine
+Documentation=https://github.com/your-org/apex-fx-bot
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=apex
+Group=apex
+WorkingDirectory=/opt/apex-fx-bot
+EnvironmentFile=/opt/apex-fx-bot/.env
+ExecStart=/opt/apex-fx-bot/.venv/bin/python -m apex_fx_bot
+Restart=always
+RestartSec=10
+StandardOutput=append:/var/log/apex-fx-bot/stdout.log
+StandardError=append:/var/log/apex-fx-bot/stderr.log
+
+# Hardening
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+PrivateTmp=true
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
